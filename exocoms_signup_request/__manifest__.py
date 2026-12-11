@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     "name": "EXOCOMS - Demande d'inscription portail",
-    "version": "19.0.3.0.1",
+    "version": "19.0.3.0.3",
     "category": "Website/Website",
     "summary": "Confirmation de l'adresse email avant toute creation de compte",
     "description": """

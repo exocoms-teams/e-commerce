@@ -1,10 +1,27 @@
 # EXOCOMS — Demande d'inscription portail
 
-Odoo 19.0 — version du module `19.0.3.0.1` — licence OPL-1 (propriétaire,
+Odoo 19.0 — version du module `19.0.3.0.3` — licence OPL-1 (propriétaire,
 EXOCOMS Group).
 
 **Aucun utilisateur, aucun contact n'est créé tant que l'adresse email n'a pas
 été confirmée.**
+
+## Correctifs de la 3.0.3
+
+* **Marges verticales alignées sur la carte native.** Le conteneur des trois
+  pages reprend les 50 px au-dessus et en dessous de `.oe_login_form` : le titre
+  ne colle plus à la barre de navigation, ni le dernier lien au pied de page.
+  *(19 et 20)*
+
+## Correctifs de la 3.0.2
+
+* **Pages d'inscription recentrées.** Les trois gabarits — formulaire, page
+  d'attente, lien expiré ou invalide — n'avaient aucun conteneur borné. Sous le
+  module website, la carte de `web.login_layout` disparaît et leur contenu
+  s'étalait sur toute la largeur de la page. Ils sont désormais enveloppés dans
+  un conteneur centré de 300 px, la largeur de la carte native de `/web/login`.
+  Vérifié par rendu HTTP réel et capture d'écran sur Odoo 19 et 20 : conteneur
+  centré au pixel près sur une fenêtre de 1 600 px. *(19 et 20)*
 
 ## Correctifs de la 3.0.1
 
